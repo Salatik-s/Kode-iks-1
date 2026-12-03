@@ -1,4 +1,4 @@
-# Kode-iks · distribution mirror 1
+# Kode-iks В· distribution mirror 1
 
 Signed server installation packages for Kod Dela. The application sends a small verified bootstrap over SSH; the selected server downloads a release archive from this repository and verifies the offline signature, expiry, version, size and SHA-256 before extraction.
 
